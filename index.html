@@ -43,14 +43,10 @@
     .link-row:hover, .link-row:focus-visible { border-color: rgba(84,225,193,.7); background: var(--surface-raised); transform: translateY(-1px); box-shadow: 0 7px 20px rgba(0,0,0,.14); outline: none; }
     .link-row span { color: var(--muted); font: .76rem var(--mono); white-space: nowrap; transition: color .18s; }
     .link-row:hover span, .link-row:focus-visible span { color: var(--accent); }
-    .eaglercraft { border: 0; }
-    .eaglercraft > summary { cursor: pointer; list-style: none; }
-    .eaglercraft > summary::-webkit-details-marker { display: none; }
-    .eaglercraft > summary::after { content: "+"; color: var(--muted); font: 1.1rem var(--mono); transition: transform .18s, color .18s; }
-    .eaglercraft[open] > summary::after { content: "−"; color: var(--accent); }
-    .eaglercraft > summary:hover::after, .eaglercraft > summary:focus-visible::after { color: var(--accent); }
-    .version-list { display: grid; gap: 6px; margin: 7px 0 0; padding: 0 0 0 14px; list-style: none; border-left: 1px solid var(--line); }
-    .version-list .link-row { min-height: 44px; padding-block: 9px; background: rgba(255,255,255,.025); font-size: .9rem; }
+    .eaglercraft-bar { flex-wrap: wrap; }
+    .eaglercraft-options { display: flex; align-items: center; gap: 7px; }
+    .eaglercraft-options a { padding: 6px 9px; border: 1px solid var(--line); border-radius: 7px; color: var(--muted); font: .72rem var(--mono); white-space: nowrap; transition: border-color .18s, color .18s, background .18s; }
+    .eaglercraft-options a:hover, .eaglercraft-options a:focus-visible { border-color: var(--accent); background: rgba(84,225,193,.08); color: var(--accent); outline: none; }
     .footer { margin-top: 25px; padding-top: 16px; border-top: 1px solid rgba(82,100,124,.45); color: var(--muted); font: .68rem var(--mono); }
     @media (max-width: 420px) { .page { width: calc(100% - 28px); } .link-row { padding-inline: 13px; font-size: .92rem; } .link-row span { font-size: .68rem; } }
     @media (prefers-reduced-motion: reduce) { body::before { animation: none; } .typed { width: 7.5ch; animation: none; border-right: 0; } .link-row { transition: none; } }
@@ -62,15 +58,7 @@
     <h1 aria-label="girthub"><span class="typed" aria-hidden="true">girthub</span></h1>
     <nav aria-label="Projects">
       <ul class="link-list">
-        <li>
-          <details class="eaglercraft">
-            <summary class="link-row">Eaglercraft <span>Choose a version</span></summary>
-            <ul class="version-list">
-              <li><a class="link-row" href="https://girt26.github.io/zeuscraft">Version 26.2 <span>↗</span></a></li>
-              <li><a class="link-row" href="https://girt26.github.io/pixelclient">Version 1.12.2 <span>↗</span></a></li>
-            </ul>
-          </details>
-        </li>
+        <li><div class="link-row eaglercraft-bar"><strong>Eaglercraft</strong><div class="eaglercraft-options" aria-label="Choose an Eaglercraft version"><a href="https://girt26.github.io/zeuscraft">26.2 ↗</a><a href="https://girt26.github.io/pixelclient">1.12.2 ↗</a></div></div></li>
         <li><a class="link-row" href="https://girt26.github.io/html">Offline Games <span>Main Stash ↗</span></a></li>
         <li><a class="link-row" href="https://girt26.github.io/thiscord">Chat <span>↗</span></a></li>
         <li><a class="link-row" href="https://worldflightsimulator.com" target="_blank" rel="noopener noreferrer">World Flight Sim <span>↗</span></a></li>
